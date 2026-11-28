@@ -23,12 +23,18 @@ export default function Footer() {
 
           {/* Links */}
           <div>
-            <h4 className="text-white font-semibold mb-4">Reviews</h4>
+            <h4 className="text-white font-semibold mb-4">Guides &amp; Reviews</h4>
             <ul className="space-y-2 text-sm">
               <li><Link href="/blog/best-web-hosting-2026" className="hover:text-white transition-colors">Best Hosting 2026</Link></li>
-              <li><Link href="/blog/hostinger-vs-bluehost" className="hover:text-white transition-colors">Hostinger vs Bluehost</Link></li>
-              <li><Link href="/blog/how-to-start-a-blog" className="hover:text-white transition-colors">How to Start a Blog</Link></li>
-              <li><Link href="/blog" className="hover:text-white transition-colors">All Reviews</Link></li>
+              <li><Link href="/blog/best-vps-hosting-2026" className="hover:text-white transition-colors">Best VPS Hosting 2026</Link></li>
+              <li><Link href="/compare/hostinger-vs-bluehost" className="hover:text-white transition-colors">Hostinger vs Bluehost</Link></li>
+              <li><Link href="/compare/servebolt-vs-wpengine" className="hover:text-white transition-colors">WP Engine vs Servebolt</Link></li>
+              <li><Link href="/blog/best-domain-registrars-2026" className="hover:text-white transition-colors">Best Domain Registrars</Link></li>
+              <li><Link href="/blog/best-vpn-for-remote-work-2026" className="hover:text-white transition-colors">Remote Work VPNs</Link></li>
+              <li><Link href="/blog/gearup-vs-exitlag-2026" className="hover:text-white transition-colors">GearUP vs ExitLag</Link></li>
+              <li><Link href="/compare" className="hover:text-white transition-colors">All Comparisons</Link></li>
+              <li><Link href="/deals" className="hover:text-white transition-colors">Hosting Deals</Link></li>
+              <li><Link href="/blog" className="hover:text-white transition-colors">All Articles</Link></li>
             </ul>
           </div>
 

@@ -51,6 +51,6 @@ Everything else: deeper cleaning, performance tools (RAMJet, CPU Boost), unlimit
 
 ## Verdict: System Mechanic 4.4/5, CCleaner 3.8/5
 
-If you just want a free junk cleaner, keep CCleaner Free and spend nothing. If you want broader automation across every PC you own, System Mechanic is the stronger feature set at the same list price — and materially cheaper with the 50% first-year coupon.
+If you just want a free junk cleaner, keep CCleaner Free and spend nothing. If you want broader automation across every PC you own, System Mechanic is the stronger feature set at the same list price — and materially cheaper with the 50% first-year coupon (see our full [Iolo System Mechanic coupon & pricing guide](/blog/iolo-system-mechanic-coupon-2026) or [AOMEI Backupper review](/blog/aomei-backupper-review-2026) for backups).
 
 [Try Iolo System Mechanic Risk-Free →](https://www.jdoqocy.com/click-101761537-15733311?sid=iolo-vs-ccleaner-2026)
