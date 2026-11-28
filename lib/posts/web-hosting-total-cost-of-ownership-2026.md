@@ -71,7 +71,7 @@ The performance advantage comes from the infrastructure, not the plan tier.
 
 **Best for:** First website, personal blogs, testing projects
 
-[**Get Hostinger Single Plan →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Hostinger Single Plan →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 
@@ -219,7 +219,7 @@ For the absolute minimum spend, **Namecheap** at $1.98/month works but comes wit
 
 Avoid HostGator at any price.
 
-[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848) | [**Get DreamHost →**](https://www.dreamhost.com) | [**Get Namecheap →**](https://www.namecheap.com)
+[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430) | [**Get DreamHost →**](https://www.dreamhost.com) | [**Get Namecheap →**](https://www.namecheap.com)
 
 <!-- related-reading -->
 

@@ -208,14 +208,24 @@ export default async function PostPage({ params }: Props) {
                   Hostinger is our top editorial pick for budget-friendly hosting.
                 </p>
                 <p className="text-xs text-indigo-300 mb-4">Promotional and renewal prices change — check the current offer.</p>
-                <a
-                  href="https://www.dpbolvw.net/click-101761537-17226848"
-                  target="_blank"
-                  rel="noopener noreferrer sponsored"
-                  className="block w-full text-center bg-white text-indigo-700 font-bold py-3 rounded-xl hover:bg-yellow-50 transition-colors"
-                >
-                  Check Current Hostinger Pricing →
-                </a>
+                <div className="space-y-2.5">
+                  <a
+                    href="https://www.dpbolvw.net/click-101761537-17112430"
+                    target="_blank"
+                    rel="noopener noreferrer sponsored"
+                    className="block w-full text-center bg-white text-indigo-700 font-bold py-3 rounded-xl hover:bg-yellow-50 transition-colors"
+                  >
+                    Check Current Hostinger Pricing →
+                  </a>
+                  <a
+                    href="https://www.anrdoezrs.net/click-101761537-17061251"
+                    target="_blank"
+                    rel="noopener noreferrer sponsored"
+                    className="block w-full text-center bg-indigo-500/40 text-white border border-white/25 font-semibold py-2.5 rounded-xl hover:bg-indigo-500/60 transition-colors text-sm"
+                  >
+                    Try Hostinger AI Builder Free →
+                  </a>
+                </div>
               </div>
 
               {/* Table of Contents */}

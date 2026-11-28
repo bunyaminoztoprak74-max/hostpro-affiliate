@@ -45,7 +45,7 @@ To check speed for your own site, test a fresh install during the money-back win
 
 ## Where to Sign Up
 
-[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 ## Related Reading: Performance Benchmarks by Category
 

@@ -43,7 +43,7 @@ WordPress powers 43% of all websites on the internet — but not all WordPress h
 
 **Best for:** Bloggers, small business sites, WooCommerce stores under 5,000 monthly orders
 
-[Get Hostinger — 75% off](https://www.dpbolvw.net/click-101761537-17226848)
+[Get Hostinger — 75% off](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 
@@ -142,7 +142,7 @@ When you outgrow shared hosting, **Cloudways** (starting at $11/mo) is the logic
 
 If WordPress is your livelihood and you want the best possible tooling and support, **WP Engine** is worth every dollar.
 
-[Start with Hostinger — 75% off today](https://www.dpbolvw.net/click-101761537-17226848)
+[Start with Hostinger — 75% off today](https://www.dpbolvw.net/click-101761537-17112430)
 
 ## June 2026 WordPress Hosting Prices (Verified)
 

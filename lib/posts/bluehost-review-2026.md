@@ -140,7 +140,7 @@ Hostinger Premium ($3.99/month) — faster, more reliable, better support, 100 s
 **Rating: 3.9/5** — Below average for the price. Not recommended.
 
 **Alternatives we prefer:**
-- [**Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848)
+- [**Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430)
 - [**SiteGround →**](https://www.siteground.com)
 - [**DreamHost →**](https://www.dreamhost.com) (similar pricing, better privacy features)
 
@@ -166,6 +166,6 @@ Hostinger Premium ($3.99/month) — faster, more reliable, better support, 100 s
 - [DreamHost review 2026: privacy-focused alternative to Bluehost](/blog/dreamhost-review-2026)
 - [Hostinger vs Bluehost 2026: head-to-head comparison](/blog/hostinger-vs-bluehost)
 
-> **Considering Bluehost anyway?** [Visit Bluehost →](https://www.bluehost.com) for the official WordPress.org pick, or see why we rate [Hostinger](https://www.dpbolvw.net/click-101761537-17226848) higher on renewal pricing in our [Hostinger vs Bluehost comparison](/compare/hostinger-vs-bluehost).
+> **Considering Bluehost anyway?** [Visit Bluehost →](https://www.bluehost.com) for the official WordPress.org pick, or see why we rate [Hostinger](https://www.dpbolvw.net/click-101761537-17112430) higher on renewal pricing in our [Hostinger vs Bluehost comparison](/compare/hostinger-vs-bluehost).
 
 *Disclosure: This review may contain affiliate links. See our [affiliate disclosure](/disclosure).*

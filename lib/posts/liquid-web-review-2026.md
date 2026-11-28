@@ -39,8 +39,8 @@ It can be, if downtime and slow response cost you more than the price difference
 
 ## Alternatives to consider
 
-Budget and mid-range options include [Hostinger](https://www.dpbolvw.net/click-101761537-17226848) and [Cloudways](https://www.cloudways.com/en/?id=2170350). Compare current plan details and test with a money-back window before committing.
+Budget and mid-range options include [Hostinger](https://www.dpbolvw.net/click-101761537-17112430) and [Cloudways](https://www.cloudways.com/en/?id=2170350). Compare current plan details and test with a money-back window before committing.
 
 ## Where to Sign Up
 
-> **80% of the capability at 20% of the price:** [Hostinger](https://www.dpbolvw.net/click-101761537-17226848) from $2.99/month or [Cloudways](https://www.cloudways.com/en/?id=2170350) from $14/month, both reviewed in full.
+> **80% of the capability at 20% of the price:** [Hostinger](https://www.dpbolvw.net/click-101761537-17112430) from $2.99/month or [Cloudways](https://www.cloudways.com/en/?id=2170350) from $14/month, both reviewed in full.

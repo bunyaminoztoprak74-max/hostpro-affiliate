@@ -54,7 +54,7 @@ Hostinger's NVMe SSD storage is the key differentiator for portfolio sites. Comb
 - Portfolio WordPress theme (built for creative work)
 - Any theme from ThemeForest portfolio category
 
-[**Get Hostinger for Portfolio →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Hostinger for Portfolio →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 
@@ -142,7 +142,7 @@ Yes, but it requires rebuilding your portfolio. The content can be exported but 
 
 Your portfolio represents your professional quality. Don't let slow hosting undermine the work you're showcasing. The difference between Hostinger ($3.99/month) and a slow budget host ($1.98/month) is $2/month — and it's worth every penny for the professional impression it creates.
 
-[**Get Portfolio Hosting with Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848) | [**Get SiteGround →**](https://www.siteground.com) | [**Get DreamHost →**](https://www.dreamhost.com)
+[**Get Portfolio Hosting with Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430) | [**Get SiteGround →**](https://www.siteground.com) | [**Get DreamHost →**](https://www.dreamhost.com)
 
 <!-- related-reading -->
 

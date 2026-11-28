@@ -45,7 +45,7 @@ We do not publish our own Core Web Vitals tests.
 
 ## Where to Sign Up
 
-[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 ## Related Reading: More Performance & Rating Data
 

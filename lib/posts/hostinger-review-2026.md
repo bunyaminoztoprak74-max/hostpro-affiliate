@@ -57,7 +57,7 @@ All plans require a minimum 12-month commitment. The Single plan is best for one
 
 **Important:** Always factor in the renewal price, not just the promo rate. Hostinger's renewals are still cheaper than most competitors.
 
-**Ready to start?** [Check Hostinger's current plans and promo pricing →](https://www.dpbolvw.net/click-101761537-17226848) — compare the intro and renewal price on Hostinger's site before you commit.
+**Ready to start?** [Check Hostinger's current plans and promo pricing →](https://www.dpbolvw.net/click-101761537-17112430) — compare the intro and renewal price on Hostinger's site before you commit.
 
 ## Performance: What to Expect
 
@@ -208,7 +208,7 @@ Hostinger's support team can migrate an existing WordPress site for you. In prac
 - Are an agency or developer managing multiple client sites (Premium plan)
 - Want the best price-to-performance ratio in shared hosting
 
-[See Hostinger plans and today's pricing →](https://www.dpbolvw.net/click-101761537-17226848)
+[See Hostinger plans and today's pricing →](https://www.dpbolvw.net/click-101761537-17112430)
 
 **Consider alternatives if you:**
 - Need phone support (Hostinger is chat/ticket only)
@@ -222,7 +222,7 @@ Hostinger earns its reputation as the best budget host in 2026. The combination 
 
 **Rating: 4.8/5**
 
-[Get Hostinger — 75% off today](https://www.dpbolvw.net/click-101761537-17226848)
+[Get Hostinger — 75% off today](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 

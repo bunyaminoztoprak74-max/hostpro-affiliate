@@ -87,7 +87,7 @@ Prices below are from Servebolt's pricing page as of October 2026. Confirm curre
 
 All listed plans include unlimited RAM, unmetered data transfer, free migrations, Servebolt CDN, SSH, WP-CLI, Dev/Stage/Prod environments and online chat support. The pricing page lists a 3-day free trial for new customers and a 14-day money-back guarantee on direct purchases.
 
-There is no cheap entry tier, and that is deliberate. If your site does not earn money from speed, Servebolt is probably more than you need. Budget-conscious builders should look at [Hostinger](https://www.dpbolvw.net/click-101761537-17226848) or [our cheap WordPress hosting roundup](/blog/cheap-wordpress-hosting-review).
+There is no cheap entry tier, and that is deliberate. If your site does not earn money from speed, Servebolt is probably more than you need. Budget-conscious builders should look at [Hostinger](https://www.dpbolvw.net/click-101761537-17112430) or [our cheap WordPress hosting roundup](/blog/cheap-wordpress-hosting-review).
 
 ## What We Liked
 
@@ -133,7 +133,7 @@ Servebolt's pricing page lists free, fully managed migrations with a staging clo
 
 **Skip Servebolt if:** you run a blog, portfolio or small business site that a CDN can cache end to end. [Managed WordPress hosting under $30](/blog/best-wordpress-hosting-2026) will feel similar for cached traffic at a fraction of the price. Also see our [WordPress Speed and Hosting 2026: What Affects Your Site](/blog/wordpress-hosting-speed-test).
 
-> **Not sure Servebolt is worth $99+/month?** Try [Cloudways](https://www.cloudways.com/en/?id=2170350) for flexible cloud hosting, or [Hostinger](https://www.dpbolvw.net/click-101761537-17226848) if your site does not yet need premium managed performance.
+> **Not sure Servebolt is worth $99+/month?** Try [Cloudways](https://www.cloudways.com/en/?id=2170350) for flexible cloud hosting, or [Hostinger](https://www.dpbolvw.net/click-101761537-17112430) if your site does not yet need premium managed performance.
 
 ## Verdict: 4.6/5
 

@@ -56,7 +56,7 @@ For pure storage and features per dollar, nothing comes close.
 
 **Current promotion:** Up to 75% off on annual plans. Business plan at $3.99/month on 12-month term, or $2.69/month locked in on 48 months.
 
-[Get Hostinger Business →](https://www.dpbolvw.net/click-101761537-17226848)
+[Get Hostinger Business →](https://www.dpbolvw.net/click-101761537-17112430)
 
 [Get SiteGround GrowBig Deal →](https://www.siteground.com/go/hostproreviews)
 

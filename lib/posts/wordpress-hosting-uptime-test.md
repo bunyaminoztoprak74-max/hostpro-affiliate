@@ -60,7 +60,7 @@ SLA remedies are usually account credits rather than cash, and typically require
 
 ## Where to Sign Up
 
-[**Get SiteGround →**](https://www.siteground.com) | [**Get WP Engine →**](https://wpengine.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get SiteGround →**](https://www.siteground.com) | [**Get WP Engine →**](https://wpengine.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 ## Related Reading: Related Uptime & Reliability Data
 

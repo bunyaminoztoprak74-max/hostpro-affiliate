@@ -45,7 +45,7 @@ Hostinger is the clear winner for budget hosting in 2026. The pricing is aggress
 
 **Best plan:** Premium at $3.99/mo — allows 100 websites, 100GB NVMe storage, free email. Much better value than the Single plan.
 
-[Get Hostinger — 75% off](https://www.dpbolvw.net/click-101761537-17226848)
+[Get Hostinger — 75% off](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 
@@ -103,7 +103,7 @@ For most people starting a website in 2026, **Hostinger is the best cheap hostin
 
 If you specifically want a WordPress-recommended host, go with **Bluehost**. If you've outgrown shared hosting, **Cloudways** is worth the extra cost.
 
-[Get Hostinger — Best cheap hosting in 2026](https://www.dpbolvw.net/click-101761537-17226848)
+[Get Hostinger — Best cheap hosting in 2026](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 

@@ -40,7 +40,7 @@ Hostinger's Premium plan is the best shared hosting value in 2026.
 
 **Limitation:** Weekly backups (not daily) on the Premium plan — daily backups require Business plan ($4.99/month)
 
-[**Get Hostinger Premium →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Hostinger Premium →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 
@@ -138,7 +138,7 @@ For most websites — even established ones with good traffic — quality shared
 
 ## Our Pick
 
-**For most users:** [Hostinger Premium](https://www.dpbolvw.net/click-101761537-17226848) — a good balance of features and price: 100 sites, LiteSpeed, and a low listed starting price (renewal is higher).
+**For most users:** [Hostinger Premium](https://www.dpbolvw.net/click-101761537-17112430) — a good balance of features and price: 100 sites, LiteSpeed, and a low listed starting price (renewal is higher).
 
 **For performance-first users:** [SiteGround GrowBig](https://www.siteground.com) — a higher-priced shared plan with staging and a stated uptime guarantee; consider it if performance features matter for your revenue.
 

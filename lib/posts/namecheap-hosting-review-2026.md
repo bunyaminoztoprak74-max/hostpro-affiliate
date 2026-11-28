@@ -20,7 +20,7 @@ Namecheap built its reputation as one of the cheapest domain registrars. Its hos
 
 **Bottom line:** Namecheap hosting is fine for small, low-traffic sites — particularly if you already manage domains there. It's not the best choice for serious WordPress performance. [Hostinger](/blog/hostinger-review-2026) and [SiteGround](/blog/siteground-review-2026) both offer better speed at competitive prices.
 
-> **Looking for better value?** [Hostinger](https://www.dpbolvw.net/click-101761537-17226848) lists plans from $2.99/month with NVMe storage and LiteSpeed caching (promotional pricing; renewal is higher). See our [full Hostinger review](/blog/hostinger-review-2026).
+> **Looking for better value?** [Hostinger](https://www.dpbolvw.net/click-101761537-17112430) lists plans from $2.99/month with NVMe storage and LiteSpeed caching (promotional pricing; renewal is higher). See our [full Hostinger review](/blog/hostinger-review-2026).
 
 ## Namecheap Hosting Plans 2026
 

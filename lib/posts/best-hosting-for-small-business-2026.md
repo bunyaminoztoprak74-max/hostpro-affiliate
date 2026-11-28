@@ -83,7 +83,7 @@ Hostinger Business runs WooCommerce stores with up to ~500 products and 5,000 mo
 **Support quality for business:**
 Critical for businesses that can't wait hours for hosting issues to be resolved.
 
-[**Get Hostinger Business →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Hostinger Business →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 ---
 
@@ -152,7 +152,7 @@ For most businesses, Hostinger's included email or SiteGround's Google Workspace
 
 ## Our Business Hosting Recommendations Summary
 
-**Under $6/month budget:** [Hostinger Business](https://www.dpbolvw.net/click-101761537-17226848) — best value business hosting, passes Core Web Vitals, daily backups
+**Under $6/month budget:** [Hostinger Business](https://www.dpbolvw.net/click-101761537-17112430) — best value business hosting, passes Core Web Vitals, daily backups
 
 **Premium shared option:** [SiteGround Business](https://www.siteground.com) — a higher-tier shared plan for business sites
 

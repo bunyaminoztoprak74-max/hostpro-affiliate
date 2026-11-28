@@ -18,6 +18,7 @@ const CJ_HOSTS = new Set([
 
 const CJ_PARTNERS: Record<string, string> = {
   '12589508': 'Dynadot',
+  '15734853': 'Dynadot',
   '12644849': 'Paragon Backup & Recovery',
   '13756265': 'NordVPN',
   '13795051': 'NordVPN',
@@ -38,6 +39,7 @@ const CJ_PARTNERS: Record<string, string> = {
   '15748555': 'Hostinger WordPress',
   '15753162': 'Hostinger WooCommerce',
   '15273272': 'NordPass',
+  '17262576': 'NordPass',
   '15402688': 'Abelssoft',
   '15438547': 'Surfshark',
   '15733311': 'System Mechanic',

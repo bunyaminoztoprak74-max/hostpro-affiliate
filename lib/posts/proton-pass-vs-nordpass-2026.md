@@ -29,7 +29,7 @@ Proton Pass and NordPass both store and autofill credentials, support modern aut
 
 [Check the current Proton Pass plans →](https://www.kqzyfj.com/click-101761537-15831601-1774304322000?sid=proton-pass-vs-nordpass-2026-proton-top)
 
-[Check the current NordPass offer →](https://www.jdoqocy.com/click-101761537-15273272-1655403815000?sid=proton-pass-vs-nordpass-2026-nordpass-top)
+[Check the current NordPass offer →](https://www.jdoqocy.com/click-101761537-17262576?sid=proton-pass-vs-nordpass-2026-nordpass-top)
 
 ## Security Model
 
@@ -57,4 +57,4 @@ Before paying, test autofill, passkeys, recovery and export on every operating s
 
 Choose Proton Pass for email aliases, a strong free plan and Proton ecosystem value. Choose NordPass for a focused, simple vault experience. For more options, see our [best password managers for 2026](/blog/best-password-manager-2026).
 
-[Choose Proton Pass →](https://www.kqzyfj.com/click-101761537-15831601-1774304322000?sid=proton-pass-vs-nordpass-2026-proton-bottom) | [Choose NordPass →](https://www.jdoqocy.com/click-101761537-15273272-1655403815000?sid=proton-pass-vs-nordpass-2026-nordpass-bottom)
+[Choose Proton Pass →](https://www.kqzyfj.com/click-101761537-15831601-1774304322000?sid=proton-pass-vs-nordpass-2026-proton-bottom) | [Choose NordPass →](https://www.jdoqocy.com/click-101761537-17262576?sid=proton-pass-vs-nordpass-2026-nordpass-bottom)

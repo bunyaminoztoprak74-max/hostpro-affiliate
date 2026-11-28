@@ -46,4 +46,4 @@ For your own decision, measure a fresh install from your audience's regions duri
 
 ## Where to Sign Up
 
-[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430)

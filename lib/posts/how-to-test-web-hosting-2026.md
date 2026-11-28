@@ -80,7 +80,7 @@ If any box is unchecked, request your refund before the window closes.
 
 ## Where to sign up
 
-[**Start with Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848) | [**Try Cloudways →**](https://www.cloudways.com/en/?id=2170350) | [**SiteGround →**](https://www.siteground.com) | [**WP Engine →**](https://wpengine.com) | [**Bluehost →**](https://www.bluehost.com) | [Compare hosts side by side →](/compare/hostinger-vs-bluehost)
+[**Start with Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430) | [**Try Cloudways →**](https://www.cloudways.com/en/?id=2170350) | [**SiteGround →**](https://www.siteground.com) | [**WP Engine →**](https://wpengine.com) | [**Bluehost →**](https://www.bluehost.com) | [Compare hosts side by side →](/compare/hostinger-vs-bluehost)
 
 <!-- related-reading -->
 

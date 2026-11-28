@@ -42,7 +42,7 @@ Hosting quality can change after the promotional period. *Editorial note: HostPr
 
 ## Where to Sign Up
 
-[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430)
 
 [**Get SiteGround →**](https://www.siteground.com)
 
@@ -52,7 +52,7 @@ Hosting quality can change after the promotional period. *Editorial note: HostPr
 
 [**Get Bluehost →**](https://www.bluehost.com)
 
-[**Start with Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848) | [Compare Side by Side →](/compare/hostinger-vs-bluehost)
+[**Start with Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430) | [Compare Side by Side →](/compare/hostinger-vs-bluehost)
 
 ## Related Reading: Reliability & Quality Data
 

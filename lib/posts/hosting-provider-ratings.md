@@ -46,7 +46,7 @@ Ratings on HostPro Reviews are editorial opinions based on published plan detail
 
 [**Get SiteGround →**](https://www.siteground.com) | [Full Review →](/review/siteground)
 
-[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848) | [Full Review →](/review/hostinger)
+[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430) | [Full Review →](/review/hostinger)
 
 [**Get WP Engine →**](https://wpengine.com) | [Full Review →](/review/wpengine)
 
@@ -56,7 +56,7 @@ Ratings on HostPro Reviews are editorial opinions based on published plan detail
 
 [**Get Bluehost →**](https://www.bluehost.com) | [Full Review →](/review/bluehost)
 
-[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848) | [**Get SiteGround →**](https://www.siteground.com) | [**Get WP Engine →**](https://wpengine.com)
+[**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430) | [**Get SiteGround →**](https://www.siteground.com) | [**Get WP Engine →**](https://wpengine.com)
 
 ## Related Reading: More Hosting Quality Data
 

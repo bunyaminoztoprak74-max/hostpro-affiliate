@@ -50,4 +50,4 @@ For your own site, use a fresh install on the host during the money-back window 
 
 ## Where to Sign Up
 
-[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17226848)
+[**Get Kinsta →**](https://kinsta.com) | [**Get SiteGround →**](https://www.siteground.com) | [**Get Hostinger →**](https://www.dpbolvw.net/click-101761537-17112430)
