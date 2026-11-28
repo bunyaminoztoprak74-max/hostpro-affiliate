@@ -49,7 +49,7 @@ Large endpoint scans can be noticeable on budget shared hosting. Schedule them d
 
 Wordfence Free is the obvious first layer for a small hobby site. Paid Wordfence improves firewall-rule timing and support. Sucuri costs more but packages edge protection, CDN and repeated cleanup, making the comparison less about plugin price and more about the cost of incident response.
 
-[Check Sucuri plans →](https://www.anrdoezrs.net/click-101761541-13942202?sid=sucuri-vs-wordfence-2026-cta)
+[Check Sucuri plans →](https://www.anrdoezrs.net/click-101761537-13942202?sid=sucuri-vs-wordfence-2026-cta)
 
 ## 2026 Pricing Snapshot
 

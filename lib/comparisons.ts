@@ -222,8 +222,8 @@ export const comparisons: Comparison[] = [
   {
     slug: 'hostinger-vs-bluehost',
     title: 'Hostinger vs Bluehost 2026',
-    metaTitle: 'Hostinger vs Bluehost 2026: $2.99 vs $3.95 — Renewal & Value',
-    metaDescription: 'Hostinger ($2.99/mo, 100 GB NVMe, $8.99 renewal) vs Bluehost ($3.95/mo, 50 GB SSD, $13.99 renewal). Side-by-side features, support & honest verdict.',
+    metaTitle: 'Hostinger vs Bluehost 2026: $2.99 vs $3.95 — 3-Year Renewal Cost & Winner',
+    metaDescription: 'Hostinger ($2.99/mo, 100 GB NVMe, $8.99 renewal) vs Bluehost ($3.95/mo, 50 GB SSD, $13.99 renewal). See why Hostinger saves ~$180 over 3 years.',
     host1: HOSTINGER,
     host2: BLUEHOST,
     winner: 1,
@@ -258,7 +258,7 @@ export const comparisons: Comparison[] = [
         answer: 'Not necessarily. The WordPress.org recommendation reflects a hosting partnership, not a performance ranking. Both hosts offer 1-click WordPress installation and solid WordPress compatibility. We have not run our own speed tests on either, so check independent benchmarks if raw WordPress performance is your priority; on price and storage, Hostinger lists the better value.',
       },
     ],
-    lastUpdated: '2026-05-19',
+    lastUpdated: '2026-11-29',
   },
   {
     slug: 'cloudways-vs-wpengine',
@@ -424,8 +424,8 @@ export const comparisons: Comparison[] = [
   {
     slug: 'servebolt-vs-wpengine',
     title: 'Servebolt vs WP Engine 2026',
-    metaTitle: 'Servebolt vs WP Engine 2026: Which Managed WordPress Host Wins?',
-    metaDescription: 'WP Engine vs Servebolt compared: pricing, staging, ecosystem, support and benchmark context for two premium managed WordPress hosts. Updated October 2026.',
+    metaTitle: 'WP Engine vs Servebolt 2026: Pricing ($28 vs $99), Speed & Verdict',
+    metaDescription: 'WP Engine vs Servebolt compared for 2026: Genesis tooling & $28/mo entry vs $99/mo dynamic WooCommerce speed, ReviewSignal benchmarks & staging.',
     host1: SERVEBOLT,
     host2: WPENGINE,
     winner: 'tie',
@@ -461,13 +461,13 @@ export const comparisons: Comparison[] = [
         answer: 'Servebolt\'s Pro plan includes 5 live sites from $99/month, and higher plans include 25 or 50. WP Engine lets you build a plan around your capacity, so compare the total for the number of sites you actually run. Also weigh WP Engine\'s tooling and themes against Servebolt\'s dynamic-request limits.',
       },
     ],
-    lastUpdated: '2026-10-21',
+    lastUpdated: '2026-11-29',
   },
   {
     slug: 'servebolt-vs-cloudways',
     title: 'Servebolt vs Cloudways 2026',
-    metaTitle: 'Servebolt vs Cloudways 2026: Which Managed Hosting Wins?',
-    metaDescription: 'Servebolt vs Cloudways: premium WordPress-only performance hosting vs flexible multi-cloud hosting. See which fits your site better in 2026.',
+    metaTitle: 'Cloudways vs Servebolt 2026: $11 Cloud vs $99 WordPress Speed — Verdict',
+    metaDescription: 'Cloudways ($11/mo multi-cloud) vs Servebolt ($99/mo origin speed & ReviewSignal benchmarks): pricing gap, WooCommerce performance & free trial.',
     host1: SERVEBOLT,
     host2: CLOUDWAYS,
     winner: 2,
@@ -497,7 +497,7 @@ export const comparisons: Comparison[] = [
         answer: 'Servebolt\'s pricing reflects unlimited RAM per plan and infrastructure specifically tuned for fast uncached WordPress response times, positioning it toward large publishers and high-volume WooCommerce stores rather than general-purpose sites. Cloudways spreads cost efficiency across flexible cloud providers and pay-as-you-go billing, making it cheaper for typical WordPress and multi-CMS use cases.',
       },
     ],
-    lastUpdated: '2026-07-31',
+    lastUpdated: '2026-11-29',
   },
 ]
 

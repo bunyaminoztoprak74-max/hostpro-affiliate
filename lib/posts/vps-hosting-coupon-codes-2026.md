@@ -60,7 +60,7 @@ Whichever provider you choose, run through this checklist before deploying a liv
 4. **Enable a firewall** (ufw on Ubuntu, firewalld on CentOS/AlmaLinux) allowing only the ports you actually use.
 5. **Install fail2ban** to auto-block IPs after repeated failed login attempts.
 6. **Set up automatic OS security updates** for critical patches.
-7. **Add a web application firewall** in front of any public site — [Sucuri's WAF](https://www.anrdoezrs.net/click-101761541-13942202) is the option we recommend most often for WordPress deployments, since it filters malicious traffic before it reaches the server and includes malware cleanup if something does get through.
+7. **Add a web application firewall** in front of any public site — [Sucuri's WAF](https://www.anrdoezrs.net/click-101761537-13942202) is the option we recommend most often for WordPress deployments, since it filters malicious traffic before it reaches the server and includes malware cleanup if something does get through.
 8. **Configure automated off-server backups** — don't rely solely on provider snapshots stored on the same infrastructure.
 
 ## Comparison: Raw VPS vs. Managed Hosting on Total Cost
@@ -113,7 +113,7 @@ Test on monthly billing for the first 30-60 days, then switch to annual once you
 
 Skip the coupon-aggregator sites and check the provider's own checkout page for the current promotion — that's the only discount guaranteed to be live. Whichever you choose, run the security checklist above before you point a domain at the server, and add a WAF like Sucuri if the site will handle customer data or payments.
 
-[**Get Contabo VPS →**](https://www.contabo.com) | [**Try Cloudways Free →**](https://www.cloudways.com/en/?id=2170350) | [**Protect Your Site with Sucuri →**](https://www.anrdoezrs.net/click-101761541-13942202)
+[**Get Contabo VPS →**](https://www.contabo.com) | [**Try Cloudways Free →**](https://www.cloudways.com/en/?id=2170350) | [**Protect Your Site with Sucuri →**](https://www.anrdoezrs.net/click-101761537-13942202)
 
 *Affiliate disclosure: This post contains affiliate links. If you purchase through them, we may earn a commission at no extra cost to you. See our [affiliate disclosure](/disclosure) for details.*
 

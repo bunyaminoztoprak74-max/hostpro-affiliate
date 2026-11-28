@@ -41,8 +41,16 @@ const RELATED_LINKS: Record<string, { href: string; label: string }[]> = {
     { href: '/blog/hostinger-vs-bluehost', label: 'Hostinger vs Bluehost 2026: Full editorial breakdown' },
     { href: '/blog/hostinger-review-2026', label: 'Hostinger review 2026: pricing, hPanel & renewals' },
     { href: '/blog/bluehost-review-2026', label: 'Bluehost review 2026: pros, cons & alternatives' },
+    { href: '/blog/cheap-wordpress-hosting-review', label: 'Cheap WordPress hosting review 2026 (under $5/mo)' },
     { href: '/blog/siteground-review-2026', label: 'SiteGround review 2026: staging, support & renewal price' },
     { href: '/blog/best-wordpress-hosting-2026', label: 'Best WordPress Hosting 2026: 7 hosts compared' },
+  ],
+  'cloudways-vs-wpengine': [
+    { href: '/blog/cloudways-vs-wpengine-2026', label: 'Cloudways vs WP Engine 2026: Deep-dive comparison' },
+    { href: '/blog/wordpress-cloud-hosting-review', label: 'WordPress cloud hosting review 2026' },
+    { href: '/compare/servebolt-vs-wpengine', label: 'WP Engine vs Servebolt 2026' },
+    { href: '/compare/servebolt-vs-cloudways', label: 'Cloudways vs Servebolt 2026' },
+    { href: '/blog/kinsta-vs-wpengine-2026', label: 'Kinsta vs WP Engine 2026' },
   ],
 }
 import { generateFAQSchema, generateBreadcrumbSchema, SITE_URL, SITE_NAME, LEAD_AUTHOR } from '@/lib/seo'

@@ -41,7 +41,7 @@ Website security services range from free CDN protection to managed platforms wi
 
 Sucuri sells a website security platform that combines a cloud firewall, malware scanning, monitoring and malware cleanup. Because the firewall is DNS-based, it can work with different hosts and content management systems without server access. On its signup page in October 2026, Sucuri listed Basic, Pro and Business plans with annual pricing starting at $229 per year for Basic. Plan details such as cleanup response times differ by tier. It suits business sites and stores that want an outside team and a firewall in one product. It is more than a small hobby site needs.
 
-[Check current Sucuri plans →](https://www.anrdoezrs.net/click-101761541-13942202)
+[Check current Sucuri plans →](https://www.anrdoezrs.net/click-101761537-13942202)
 
 Read our [Sucuri review](/blog/sucuri-review-2026) for more detail.
 
@@ -73,13 +73,13 @@ Imunify360 is a server-side security suite designed for hosting providers and fo
 
 - **Budget is zero:** use a free CDN plan, keep everything updated, enable two-factor authentication and run a free scan such as [Sucuri SiteCheck](https://sitecheck.sucuri.net).
 - **WordPress site on a budget:** a free security plugin plus a free CDN plan and backups.
-- **Business site or store that wants help after an incident:** a managed platform such as [Sucuri](https://www.anrdoezrs.net/click-101761541-13942202).
+- **Business site or store that wants help after an incident:** a managed platform such as [Sucuri](https://www.anrdoezrs.net/click-101761537-13942202).
 - **Global audience and performance priority:** a CDN such as Cloudflare, combined with scanning.
 - **VPS or dedicated server:** a server-level suite plus a firewall.
 
 Whichever you choose, security services reduce risk but do not replace updates, strong passwords, backups and good hosting. See [how to protect your website from malware](/blog/how-to-protect-website-from-malware) and [how to clean a hacked WordPress site](/blog/how-to-clean-hacked-wordpress-site).
 
-[See Sucuri plans →](https://www.anrdoezrs.net/click-101761541-13942202)
+[See Sucuri plans →](https://www.anrdoezrs.net/click-101761537-13942202)
 
 ---
 
