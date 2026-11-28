@@ -112,39 +112,29 @@ export default async function ComparisonPage({ params }: Props) {
     '@type': 'ItemList',
     name: comparison.title,
     description: comparison.metaDescription,
-    itemListElement: [host1, host2].map((host, i) => {
-      const numericPrice = host.introPrice.replace(/[^0-9.]/g, '')
-      return {
-        '@type': 'ListItem',
-        position: i + 1,
-        item: {
-          '@type': 'Product',
-          name: `${host.name} Web Hosting`,
-          description: host.tagline,
-          url: `${SITE_URL}/compare/${slug}`,
-          ...(numericPrice && {
-            offers: {
-              '@type': 'Offer',
-              price: numericPrice,
-              priceCurrency: 'USD',
-              availability: 'https://schema.org/OnlineOnly',
-              url: `${SITE_URL}/compare/${slug}`,
-            },
-          }),
-          review: {
-            '@type': 'Review',
-            author: LEAD_AUTHOR,
-            datePublished: comparison.lastUpdated,
-            reviewRating: {
-              '@type': 'Rating',
-              ratingValue: host.rating,
-              bestRating: 5,
-              worstRating: 1,
-            },
+    // Editorial comparison pages use Product + Review (Product Snippets) without e-commerce Offer markup
+    // so Google does not flag affiliate comparisons as incomplete Merchant Listings.
+    itemListElement: [host1, host2].map((host, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: {
+        '@type': 'Product',
+        name: `${host.name} Web Hosting`,
+        description: host.tagline,
+        url: `${SITE_URL}/compare/${slug}`,
+        review: {
+          '@type': 'Review',
+          author: LEAD_AUTHOR,
+          datePublished: comparison.lastUpdated,
+          reviewRating: {
+            '@type': 'Rating',
+            ratingValue: host.rating,
+            bestRating: 5,
+            worstRating: 1,
           },
         },
-      }
-    }),
+      },
+    })),
   }
 
   const faqSchema = generateFAQSchema(faqs)
