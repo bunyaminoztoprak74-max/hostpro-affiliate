@@ -179,3 +179,10 @@ If WordPress is your livelihood and you want the best possible tooling and suppo
 - [SiteGround review 2026: best for managed shared WP?](/blog/siteground-review-2026)
 
 If your WooCommerce or logged-in traffic is the bottleneck, premium options worth testing include Servebolt. Read our [Servebolt review](/blog/servebolt-review-2026) and the [Servebolt vs Kinsta comparison](/blog/servebolt-vs-kinsta-2026), or see how it stacks up against [WP Engine](/compare/servebolt-vs-wpengine).
+
+## WordPress Setup & Optimization Tutorials
+
+- [How to Set Up Hostinger](/tutorials/how-to-set-up-hostinger) · [Build a Website Without Coding](/tutorials/how-to-build-website-without-coding)
+- [How to Install WordPress Plugins](/tutorials/how-to-install-wordpress-plugins) · [Install a WordPress Theme](/tutorials/how-to-install-wordpress-theme) · [Create a Child Theme](/tutorials/how-to-create-wordpress-child-theme)
+- [Set Up WordPress Caching](/tutorials/how-to-set-up-wordpress-caching) · [Speed Up WordPress Images](/tutorials/how-to-speed-up-wordpress-images) · [Optimize WordPress Database](/tutorials/how-to-optimize-wordpress-database)
+- [Set Up SMTP Email in WordPress](/tutorials/how-to-set-up-smtp-email-wordpress) · [Google Analytics](/tutorials/how-to-set-up-google-analytics-wordpress) · [Google Search Console](/tutorials/how-to-set-up-google-search-console) · [WordPress SEO for Beginners](/tutorials/wordpress-seo-beginners)

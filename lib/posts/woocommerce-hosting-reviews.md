@@ -202,6 +202,9 @@ WooCommerce: more control, lower total cost at scale, requires hosting managemen
 ## Related Reading: WooCommerce Hosting Resources
 
 - [best hosting for ecommerce 2026](/blog/hosting-for-ecommerce-review)
+- [How to Set Up WooCommerce Step by Step](/tutorials/how-to-set-up-woocommerce)
+- [How to Set Up WooCommerce Payments](/tutorials/how-to-set-up-woocommerce-payments)
+- [How to Speed Up WooCommerce](/tutorials/how-to-speed-up-woocommerce)
 - [WordPress cloud hosting for WooCommerce](/blog/wordpress-cloud-hosting-review)
 - [best hosting for startups: launch your store](/blog/hosting-for-startups-review)
 - [hosting SLA analysis: uptime for ecommerce](/blog/web-hosting-sla-uptime-analysis-2026)

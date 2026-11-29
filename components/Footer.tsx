@@ -33,6 +33,7 @@ export default function Footer() {
               <li><Link href="/blog/best-vpn-for-remote-work-2026" className="hover:text-white transition-colors">Remote Work VPNs</Link></li>
               <li><Link href="/blog/gearup-vs-exitlag-2026" className="hover:text-white transition-colors">GearUP vs ExitLag</Link></li>
               <li><Link href="/compare" className="hover:text-white transition-colors">All Comparisons</Link></li>
+              <li><Link href="/tutorials" className="hover:text-white transition-colors">Tutorials &amp; Setup</Link></li>
               <li><Link href="/deals" className="hover:text-white transition-colors">Hosting Deals</Link></li>
               <li><Link href="/blog" className="hover:text-white transition-colors">All Articles</Link></li>
             </ul>
