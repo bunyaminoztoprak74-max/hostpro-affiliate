@@ -185,12 +185,23 @@ const topics = [
   },
   {
     emoji: '🔒',
-    title: 'WordPress Security',
-    desc: 'Security plugins and services, from firewalls to malware cleanup.',
+    title: 'Security & Privacy',
+    desc: 'WordPress firewalls, malware cleanup, and password managers compared.',
     links: [
+      { href: '/blog/best-password-manager-2026', label: 'Best password managers 2026' },
       { href: '/blog/best-wordpress-security-solutions', label: 'Best WordPress security services' },
       { href: '/blog/sucuri-review-2026', label: 'Sucuri review' },
       { href: '/blog/best-website-security-services', label: 'Website security services' },
+    ],
+  },
+  {
+    emoji: '☁️',
+    title: 'Cloud & Budget VPS',
+    desc: 'Unmanaged and managed NVMe VPS providers benchmarked by RAM-per-dollar.',
+    links: [
+      { href: '/blog/best-cheap-vps-hosting-2026', label: 'Best cheap VPS hosting 2026' },
+      { href: '/blog/contabo-review-2026', label: 'Contabo VPS review 2026' },
+      { href: '/blog/best-vps-hosting-2026', label: 'Best VPS hosting 2026' },
     ],
   },
 ]
